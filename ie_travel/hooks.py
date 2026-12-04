@@ -11,15 +11,15 @@ app_license = "mit"
 required_apps = ["erpnext"]
 
 # Each item in the list will be shown as an app in the apps page
-# add_to_apps_screen = [
-# 	{
-# 		"name": "ie_travel",
-# 		"logo": "/assets/ie_travel/logo.png",
-# 		"title": "IE Travel",
-# 		"route": "/ie_travel",
-# 		"has_permission": "ie_travel.api.permission.has_app_permission",
-# 	}
-# ]
+# The route names the sidebar ("shell") before the page: /desk/<sidebar>/<page>
+add_to_apps_screen = [
+	{
+		"name": "ie_travel",
+		"logo": "/assets/ie_travel/ie_travel.png",
+		"title": "IE Travel",
+		"route": "/desk/ie-travel/project",
+	}
+]
 
 # The dock, the rail down the left of the desk, is a document rather than a hook. Author it in
 # Manage Dock on a developer-mode site and press Export to App, and it is written to
