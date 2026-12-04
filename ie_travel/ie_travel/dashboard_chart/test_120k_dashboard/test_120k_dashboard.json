@@ -1,0 +1,42 @@
+{
+ "chart_name": "Test 120K Dashboard",
+ "chart_type": "Report",
+ "creation": "2024-10-13 19:10:24.528899",
+ "custom_options": "{\r\n  \"chart_type\": \"bar\",\r\n  \"title\": \"Account Summary for First 5 Accounts\",\r\n  \"x_axis_label\": \"Accounts\",\r\n  \"y_axis_label\": \"Amount (in currency)\",\r\n  \"data\": {\r\n    \"labels\": [\"AB Travel - IE\", \"AC Travel - IE\", \"CB Travel - IE\", \"KG - Travel - IE\", \"PO Travel - IE\"],\r\n    \"datasets\": [\r\n      {\r\n        \"name\": \"Total Debit\",\r\n        \"values\": [\r\n          120000,\r\n          120000,\r\n          120000,\r\n          120000,\r\n          120000\r\n        ],\r\n        \"backgroundColor\": \"#28a745\"\r\n      },\r\n      {\r\n        \"name\": \"Total Credit\",\r\n        \"values\": [\r\n          54024,\r\n          0,\r\n          43506,\r\n          101846,\r\n          98746\r\n        ],\r\n        \"backgroundColor\": \"#dc3545\"\r\n      },\r\n      {\r\n        \"name\": \"Balance\",\r\n        \"values\": [\r\n          65976,\r\n          120000,\r\n          76494,\r\n          17154,\r\n          21254\r\n        ],\r\n        \"backgroundColor\": \"#007bff\"\r\n      }\r\n    ]\r\n  },\r\n  \"options\": {\r\n    \"xAxisMode\": \"tick\",\r\n    \"yAxisMode\": \"span\",\r\n    \"barOptions\": {\r\n      \"stacked\": false\r\n    }\r\n  }\r\n}\r\n",
+ "docstatus": 0,
+ "doctype": "Dashboard Chart",
+ "filters_json": "{}",
+ "group_by_type": "Count",
+ "idx": 0,
+ "is_public": 0,
+ "is_standard": 1,
+ "modified": "2026-12-04 12:13:37.333184",
+ "modified_by": "Administrator",
+ "module": "IE Travel",
+ "name": "Test 120K Dashboard",
+ "number_of_groups": 0,
+ "owner": "erp_admin@cmu.com",
+ "report_name": "Test 120k Report",
+ "roles": [],
+ "show_values_over_chart": 0,
+ "time_interval": "Yearly",
+ "timeseries": 0,
+ "timespan": "Last Year",
+ "type": "Bar",
+ "use_report_chart": 0,
+ "x_field": "account",
+ "y_axis": [
+  {
+   "color": "#29CD42",
+   "y_field": "total_debit"
+  },
+  {
+   "color": "#ff0000",
+   "y_field": "total_credit"
+  },
+  {
+   "color": "#4463F0",
+   "y_field": "balance"
+  }
+ ]
+}
