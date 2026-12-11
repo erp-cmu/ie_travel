@@ -1,0 +1,14 @@
+[
+ {
+  "doctype": "Role Profile",
+  "modified": "2026-12-11 12:00:00.000000",
+  "name": "IE Travel Admin",
+  "role_profile": "IE Travel Admin",
+  "roles": [
+   {"doctype": "Has Role", "role": "Accounts User"},
+   {"doctype": "Has Role", "role": "Employee"},
+   {"doctype": "Has Role", "role": "Projects Manager"},
+   {"doctype": "Has Role", "role": "Projects User"}
+  ]
+ }
+]

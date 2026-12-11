@@ -18,6 +18,7 @@ add_to_apps_screen = [
 		"logo": "/assets/ie_travel/ie_travel.png",
 		"title": "IE Travel",
 		"route": "/desk/ie-travel/project",
+		"has_permission": "ie_travel.permissions.has_app_permission",
 	}
 ]
 
@@ -279,3 +280,7 @@ add_to_apps_screen = [
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+
+# Role Profile "IE Travel Admin" (travel projects, tasks and journal entries), imported on migrate
+# from fixtures/.
+fixtures = [{"dt": "Role Profile", "filters": [["name", "in", ["IE Travel Admin"]]]}]
